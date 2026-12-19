@@ -1,0 +1,16 @@
+[project]
+name = "robot-arm-sim"
+version = "0.1.0"
+description = "Robot arm simulation with the SO-101 in MuJoCo Playground"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = [
+    "slow: builds the simulation environment",
+    "render: needs offscreen rendering",
+]

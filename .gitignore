@@ -1,0 +1,9 @@
+runs/
+results/
+*.pt
+*.npz
+*.mp4
+__pycache__/
+.pytest_cache/
+.DS_Store
+MUJOCO_LOG.TXT
